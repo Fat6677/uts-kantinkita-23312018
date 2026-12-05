@@ -22,3 +22,13 @@ Pencatatan transaksi, preorder, status pesanan, pengelolaan stok, dan laporan pe
 - `docs/kebutuhan-nonfungsional.md`
 - `docs/user-stories.md`
 - `docs/acceptance-criteria.md`
+
+## Panduan Penggunaan
+
+1. Clone repository KantinKita.
+2. Buka folder proyek menggunakan VS Code.
+3. Buka folder docs untuk melihat dokumentasi.
+4. Gunakan git status untuk melihat perubahan.
+5. Gunakan git add untuk menambahkan perubahan.
+6. Gunakan git commit untuk menyimpan perubahan.
+7. Gunakan git push untuk mengunggah perubahan ke GitHub.
